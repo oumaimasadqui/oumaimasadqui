@@ -1,4 +1,4 @@
-# I'm Oumaima 🫒
+# I'm Oumaima 🪄
 
 ---
 
